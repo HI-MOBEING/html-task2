@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>نموذج بيانات متكامل (GET Method)</title>
+    
+</head>
+<body>
+
+    <form action="test.py" method="get">
+        
+        <div class="form-field">
+            <label for="username" class="input-label">اسم المستخدم (Username):</label>
+            <span class="advice">نصيحة: يجب أن يكون فريداً ويتكون من أحرف وأرقام فقط.</span>
+            <input type="text" id="username" name="username" required>
+        </div>
+        <hr>
+
+        <div class="form-field">
+            <label for="password" class="input-label">كلمة المرور (Password):</label>
+            <span class="advice">نصيحة: استخدم 8 أحرف على الأقل تشمل حروفاً كبيرة وصغيرة ورموزاً.</span>
+            <input type="password" id="password" name="password">
+        </div>
+        <hr>
+
+        <div class="form-field">
+            <label for="mobile" class="input-label">الهاتف المحمول (Mobile):</label>
+            <span class="advice">نصيحة: أدخل الرقم بصيغة دولية مثل +20100 (234) 123.</span>
+            <input type="tel" id="mobile" name="mobile" pattern="^\+\d{2,4} \(\d{3}\) \d{3,}$" placeholder="+20100 (234) 123">
+        </div>
+        <hr>
+
+        <div class="form-field">
+            <label for="email" class="input-label">البريد الإلكتروني (Email):</label>
+            <span class="advice">نصيحة: تأكد من إدخال بريد إلكتروني صالح وتستخدمه فعلاً.</span>
+            <input type="email" id="email" name="email" required>
+        </div>
+        <hr>
+
+        <div class="form-field">
+            <label for="subject" class="input-label">الموضوع (Subject):</label>
+            <span class="advice">نصيحة: اجعل العنوان مختصراً ومعبراً عن محتوى رسالتك.</span>
+            <input type="text" id="subject" name="subject">
+        </div>
+        <hr>
+        
+        <input type="hidden" name="hidden_id" value="98765">
+
+        
+        <div class="option-group">
+            <h3>اختر مهاراتك (Skills):</h3>
+            <div class="option-item">
+                <input type="checkbox" id="ps" name="skills" value="Problem Solving" checked>
+                <label for="ps">حل المشكلات (Problem Solving)</label>
+            </div>
+
+            <div class="option-item">
+                <input type="checkbox" id="lt" name="skills" value="Logical Thinking">
+                <label for="lt">التفكير المنطقي (Logical Thinking)</label>
+            </div>
+            
+            <div class="option-item">
+                <input type="checkbox" id="as" name="skills" value="Advanced Search">
+                <label for="as">البحث المتقدم (Advanced Search)</label>
+            </div>
+
+            <div class="option-item">
+                <input type="checkbox" id="an" name="skills" value="Analysis">
+                <label for="an">التحليل (Analysis)</label>
+            </div>
+
+            <div class="option-item">
+                <input type="checkbox" id="pl" name="skills" value="Planning">
+                <label for="pl">التخطيط (Planning)</label>
+            </div>
+        </div>
+        <hr>
+
+        <div class="option-group">
+            <h3>اختر وظيفتك (Job):</h3>
+            <div class="option-item">
+                <input type="radio" id="fe" name="job" value="Front-End Developer">
+                <label for="fe">مطور واجهات أمامية (Front-End Developer)</label>
+            </div>
+
+            <div class="option-item">
+                <input type="radio" id="be" name="job" value="Back-End Developer" checked>
+                <label for="be">مطور واجهات خلفية (Back-End Developer)</label>
+            </div>
+
+            <div class="option-item">
+                <input type="radio" id="ba" name="job" value="Business Analyst">
+                <label for="ba">محلل أعمال (Business Analyst)</label>
+            </div>
+
+            <div class="option-item">
+                <input type="radio" id="pm" name="job" value="Project Manager">
+                <label for="pm">مدير مشروع (Project Manager)</label>
+            </div>
+
+            <div class="option-item">
+                <input type="radio" id="sm" name="job" value="Scrum Master">
+                <label for="sm">سكروم ماستر (Scrum Master)</label>
+            </div>
+        </div>
+        <hr>
+
+        <div class="buttons-container">
+            <input type="submit" value="Send Data" class="send-button">
+            
+            <button type="reset" class="reset-button">Empty Form</button>
+        </div>
+
+    </form>
+
+</body>
+</html>
